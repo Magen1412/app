@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sorry baba 💗 + Movie Date 🍿</title>
+<style>
+:root{--bg:#fff0f3;--card:#ffffff;--ink:#4a1d2c;--soft:#8a4a5e;--accent:#e63b6b;--accent2:#ff8fab}
+@media (prefers-color-scheme:dark){:root{--bg:#2a1220;--card:#3b1a2e;--ink:#ffe3ea;--soft:#e8aabd;--accent:#ff5c8a;--accent2:#ff8fab}}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;display:flex;justify-content:center;align-items:center;min-height:100vh;overflow-x:hidden}
+.stage{width:100%;max-width:460px;padding:24px;text-align:center;position:relative;z-index:2}
+.hidden{display:none}
+h1{font-size:1.6rem;margin:0 0 12px;font-weight:normal}
+p{line-height:1.7;margin:0 0 14px;overflow-wrap:anywhere}
+button{font-family:inherit;font-size:1.05rem;border:none;border-radius:999px;padding:13px 24px;background:var(--accent);color:#fff;cursor:pointer;transition:transform .2s}
+button:active{transform:scale(.95)}
+.env{font-size:5rem;animation:bob 2s ease-in-out infinite;display:block;margin:0 auto 16px;background:none;padding:0}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.letter{background:var(--card);border-radius:18px;padding:26px 22px;box-shadow:0 10px 30px rgba(230,59,107,.18);text-align:left}
+.letter p{opacity:0;transform:translateY(8px);transition:all .8s}
+.letter p.show{opacity:1;transform:none}
+.card{background:var(--card);border-radius:18px;padding:24px 20px;box-shadow:0 10px 30px rgba(230,59,107,.18);margin-bottom:16px}
+.time{font-size:1.3rem;color:var(--accent);margin:6px 0 16px}
+.opts{display:flex;flex-direction:column;gap:12px}
+.opts button{background:var(--card);color:var(--ink);border:2px solid var(--accent2);text-align:left;border-radius:16px}
+.opts button:hover{background:var(--accent);color:#fff}
+.menu{text-align:left;list-style:none;padding:0;margin:0 0 14px}
+.menu li{padding:7px 0;border-bottom:1px dashed var(--accent2)}
+.fine{color:var(--soft);font-size:.9rem}
+.heart{position:fixed;bottom:-30px;pointer-events:none;z-index:1;animation:rise linear forwards}
+@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+</style>
+</head>
+<body>
+<div class="stage">
+
+  <div id="s1">
+    <button class="env" id="open" aria-label="Open the letter">💌</button>
+    <p>This is for you baba.<br>Tap to open.</p>
+  </div>
+
+  <div id="s2" class="hidden">
+    <div class="letter" id="letter">
+      <p>my babyyyyyyyy,<br>
+      come here maman ....let's have a tight huggy 🤗 ....close your eyes maman .....<br>
+      inhaleeeeeeeeee.....exhaleeeeeeeeee....relax bebeb ,lets hug ziska to senti to mieux .....</p>
+
+      <p>bababa firstly i want to say sorryy for whatever happened for these past days ....soorriii baba ,moi mo ti en retard acoz mami ...mone faire toi atan beaucouppp les temps .... sorriii quand mone vini mo ti p preC pour nnr ....then mone calme moiiiii ...noun prend tout nou les temps baba ...sans noun preC pour retourne la maison ...</p>
+
+      <p>pour dimanche sorriii mone dire toi faire vite pour send largent la baba ... sorriii babab mone mal exprime moi ...mo ti dire faire vite acoz mo ti pres ar ATM et maryaz ti pres pour terminer ...pour mo pas aller et revini goodlands sa mm mone dire faire vite ...sorriii baba mone pres toi bebe ...</p>
+
+      <p>next time this wont happened baba ...mo pas pou argue back bebe .... this wont happend again baba ...mone realized mo erreur ...mo pas pour repeat sa enkor baba ....mo notice everything baba ....mo pour tryyyy mo besttttt pour sa pas rearriver enkor babab ....</p>
+
+      <p>sorryyyyyy once againnnnn babbaba .....nou met tout 1 coT ,,,,,RETOURNE bebe dou so zoulou , retourne zoulou so bebe dou .....</p>
+
+      <p>i loveeeeeeeeeeeeeeeeeeeee youuuuuuuuuuuuuuuuuuu theeeeeeeeeeee mosttttttttttttttttttttttttttttttttttttttttttt myyyyyyyyyyyyyyyyy babyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy 💗</p>
+    </div>
+    <p style="margin-top:18px"><button id="next1" class="hidden">There’s one more thing…</button></p>
+  </div>
+
+  <div id="s3" class="hidden">
+    <div class="card">
+      <div style="font-size:3rem">🎬🍿</div>
+      <h1>You’re invited</h1>
+      <p>Virtual Movie Night, just the two of us.</p>
+      <div class="time">Tonight · 10:00 PM</div>
+      <p>Pick the movie. I’ll bring the snacks.</p>
+    </div>
+    <div class="opts">
+      <button data-m="Christmas movie 🎄">🎄 A Christmas movie</button>
+      <button data-m="Hindi movie 🎭">🎭 A Hindi movie</button>
+      <button data-m="Action movie 💥">💥 An action movie</button>
+    </div>
+  </div>
+
+  <div id="s4" class="hidden">
+    <div style="font-size:3.5rem">🥰</div>
+    <h1>Date confirmed!</h1>
+    <p>Tonight, 10:00 PM · <b id="pick"></b></p>
+    <div class="card">
+      <b>Tonight’s snack menu</b>
+      <ul class="menu">
+        <li>🍿 Popcorn (extra butter, as always)</li>
+        <li>🍫 Chocolate for emergencies</li>
+        <li>🥤 Your favorite drink</li>
+        <li>🤗 Me: one hungry, apologetic snack, available for unlimited cuddles, shoulder rests and bad movie commentary</li>
+      </ul>
+      <p class="fine">Warning: the snack may talk during the movie, but promises to behave.</p>
+    </div>
+    <p>Screenshot this and send it to me so I know you said yes. 💖</p>
+  </div>
+
+</div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  function show(id){['s1','s2','s3','s4'].forEach(function(s){$(s).classList.add('hidden')});$(id).classList.remove('hidden')}
+  function hearts(n){
+    for(var i=0;i<n;i++){(function(i){setTimeout(function(){
+      var e=document.createElement('div');e.className='heart';
+      e.textContent=['💗','💖','💕','❤️'][Math.floor(Math.random()*4)];
+      e.style.left=Math.random()*100+'vw';
+      e.style.fontSize=(16+Math.random()*26)+'px';
+      e.style.animationDuration=(4+Math.random()*4)+'s';
+      document.body.appendChild(e);
+      setTimeout(function(){e.remove()},8500);
+    },i*120)})(i)}
+  }
+  $('open').onclick=function(){
+    show('s2');hearts(12);
+    var ps=document.querySelectorAll('#letter p');
+    ps.forEach(function(p,i){setTimeout(function(){p.classList.add('show')},500+i*2200)});
+    setTimeout(function(){$('next1').classList.remove('hidden')},500+ps.length*2200);
+  };
+  $('next1').onclick=function(){show('s3');hearts(6)};
+  document.querySelectorAll('.opts button').forEach(function(b){
+    b.onclick=function(){$('pick').textContent=b.getAttribute('data-m');show('s4');hearts(40)};
+  });
+})();
+</script>
+</body>
+</html>
